@@ -31,3 +31,7 @@ Enhanced Clearing and Settlement Mechanism for FPS
 - 持牌授权要求
   - 资本至少2500万港币
 - e.g. 八达通卡
+
+# Central Moneymarkets Unit (CMU)
+- est. 1990
+- 用于处理外汇基金票据及债券的结算交收
