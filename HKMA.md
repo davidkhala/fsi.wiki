@@ -1,4 +1,8 @@
-# FPS转数快
+# Faster Payment System (FPS)转数快
+
+## ECFPS
+Enhanced Clearing and Settlement Mechanism for FPS
+
 
 # Stored Value Facilities(SVF) 儲值支付工具
 - 持牌授权要求
