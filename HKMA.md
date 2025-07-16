@@ -35,3 +35,4 @@ Enhanced Clearing and Settlement Mechanism for FPS
 # Central Moneymarkets Unit (CMU)
 - est. 1990
 - 用于处理外汇基金票据及债券的结算交收
+- 与澳门MCSD互联
