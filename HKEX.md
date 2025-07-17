@@ -19,7 +19,7 @@
 
 ## Special CCASS Items (SCI)
 特殊项目，如强制性股票借贷、债券通、沪深港通
-- 结算方式：T+1
+- 结算方式：T+1。 批量净额结算？
 
 ## Special CCASS Settlement Network (SCASSN)
 专属结算网络
