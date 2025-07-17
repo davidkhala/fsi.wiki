@@ -2,6 +2,9 @@
 - HKMA和HKAB（香港银行公会）共同持有
 - 為香港的CCASS提供資金結算服務
 
+## ECG
+电子清算系统
+
 ## Real-Time Gross Settlement (RTGS)
 - HKICL负责运营
 - HKMA监管
