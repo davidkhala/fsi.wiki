@@ -9,7 +9,7 @@
 
 香港即時全額結算系統
 - 用于跨银行大额资金转拨
-- 股票交收，用于CCASS
+- 股票交收，用于[CCASS](https://github.com/davidkhala/fsi/wiki/HKEX#ccass)
 - 债券市场结算，用于CMU
 - 外汇交易同步交收，用于CLS
 
