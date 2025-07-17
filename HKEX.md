@@ -8,5 +8,8 @@
   - DvP
   - FOP
   - RDP
-
+- 交易类型
+  - 交易所买卖
+  - 结算指令Settlement Instruction(SI)
+  - 投资者指令Investor Settlement Instruction(ISI)
 
