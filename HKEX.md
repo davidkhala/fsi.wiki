@@ -13,4 +13,10 @@
   - 交易所买卖
   - 结算指令Settlement Instruction(SI)
   - 投资者指令Investor Settlement Instruction(ISI)
+## Investor Account Holder Items (IAH)
+投资者账户持有人在CCASS系统中的交易项目
+- 如投资者与券商或托管人之间的证券转移
 
+## Special CCASS Settlement Network (SCASSN)
+专属结算网络
+- 提供更高安全性与隔离性，适用于高价值或敏感交易（如债券通、跨境交易）。
