@@ -1,7 +1,7 @@
 # Hong Kong Interbank Clearing Limited (HKICL)
 - HKMA和HKAB（香港银行公会）共同持有
-- 為香港的CCASS提供資金結算服務
-
+- 提供CCASS資金結算服務
+  - 此CCASS非HKEX的CCASS系统，而是HKICL自营的的一个结算服务类型
 ## ECG
 电子清算系统
 
