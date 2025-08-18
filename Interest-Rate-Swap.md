@@ -5,7 +5,7 @@
   - Plain Vanilla Swap：將固定利率與浮動利率互換。（最常見）
   - Basis Swap: 兩種浮動利率之間互換。e.g. LIBOR vs SOFR
   - Cross-Currency Swap
-- 通常每3/6個月交換一次利息
+- 通常每3/6個月reset一次利息
 
 Notional Principal
 - 約定的本金金額
