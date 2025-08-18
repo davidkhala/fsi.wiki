@@ -30,6 +30,14 @@
 Enhanced Clearing and Settlement Mechanism for FPS
 
 
+## Faster Payment System Discount Window Repurchase Facility
+special liquidity tool
+- aka. FPS DW Repo
+- support banks in managing HKD liquidity during the post-CHATS settlement window(service unavailable).
+- operation period: Daily 17:30 - 18:30
+- Funds borrowed via this system can only be used within the FPS system, which operates 24/7 for real-time payments.
+- **Collateral**: Banks must pledge Exchange Fund Bills and Notes (EFBNs) as collateral under the Master Sale and Repurchase Agreement.
+
 # Stored Value Facilities(SVF) 儲值支付工具
 - 持牌授权要求
   - 资本至少2500万港币
